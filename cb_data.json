@@ -1,23 +1,23 @@
 {
   "sample": false,
-  "asAt": "01/12/2026",
+  "asAt": "02/12/2026",
   "office": 25.0,
   "floor": 5.4,
   "total": 30.4,
   "minimum": 5,
   "daysLogged": 49,
   "avg7": null,
-  "avg28": 2.24,
-  "rate": 2.24,
+  "avg28": 2.22,
+  "rate": 2.22,
   "nextCutoff": "06/12/2026",
   "delivery": "08/12/2026",
-  "daysToDelivery": 4,
-  "projected": 21.44,
-  "projectedSkip": 12.48,
+  "daysToDelivery": 3,
+  "projected": 23.73,
+  "projectedSkip": 14.84,
   "flag": "No order needed this Sunday",
   "suggested": null,
   "oldestBatch": "B2026.10.12",
-  "oldestDays": 49,
+  "oldestDays": 50,
   "activeBatches": 3,
   "checkDays": 35,
   "missingDays": 14,
@@ -240,5 +240,5 @@
     }
   ],
   "lastOfficeCount": "19/11/2026",
-  "officeCountDays": 12
+  "officeCountDays": 13
 }
