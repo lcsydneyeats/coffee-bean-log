@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "asAt": "07/12/2026",
+  "asAt": "08/12/2026",
   "office": 25.0,
   "floor": 5.4,
   "total": 30.4,
@@ -11,13 +11,13 @@
   "rate": 2,
   "nextCutoff": "13/12/2026",
   "delivery": "15/12/2026",
-  "daysToDelivery": 5,
-  "projected": 20.4,
-  "projectedSkip": 12.4,
+  "daysToDelivery": 4,
+  "projected": 22.4,
+  "projectedSkip": 14.4,
   "flag": "Not enough data yet - LC decides",
   "suggested": null,
   "oldestBatch": "B2026.10.12",
-  "oldestDays": 55,
+  "oldestDays": 56,
   "activeBatches": 3,
   "checkDays": 35,
   "missingDays": 14,
@@ -240,5 +240,5 @@
     }
   ],
   "lastOfficeCount": "19/11/2026",
-  "officeCountDays": 18
+  "officeCountDays": 19
 }
