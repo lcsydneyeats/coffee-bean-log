@@ -1,23 +1,23 @@
 {
   "sample": false,
-  "asAt": "17/12/2026",
+  "asAt": "18/12/2026",
   "office": 25.0,
   "floor": 5.4,
   "total": 30.4,
   "minimum": 5,
   "daysLogged": 49,
   "avg7": null,
-  "avg28": 1.8,
+  "avg28": null,
   "rate": 2,
   "nextCutoff": "20/12/2026",
   "delivery": "22/12/2026",
-  "daysToDelivery": 2,
-  "projected": 26.4,
-  "projectedSkip": 18.4,
+  "daysToDelivery": 1,
+  "projected": 28.4,
+  "projectedSkip": 20.4,
   "flag": "Not enough data yet - LC decides",
   "suggested": null,
   "oldestBatch": "B2026.10.12",
-  "oldestDays": 65,
+  "oldestDays": 66,
   "activeBatches": 3,
   "checkDays": 35,
   "missingDays": 14,
@@ -240,5 +240,5 @@
     }
   ],
   "lastOfficeCount": "19/11/2026",
-  "officeCountDays": 28
+  "officeCountDays": 29
 }
