@@ -1,6 +1,6 @@
 {
   "sample": false,
-  "asAt": "01/01/2027",
+  "asAt": "02/01/2027",
   "office": 25.0,
   "floor": 5.4,
   "total": 30.4,
@@ -17,7 +17,7 @@
   "flag": "Not enough data yet - LC decides",
   "suggested": null,
   "oldestBatch": "B2026.10.12",
-  "oldestDays": 80,
+  "oldestDays": 81,
   "activeBatches": 3,
   "checkDays": 35,
   "missingDays": 14,
@@ -240,5 +240,5 @@
     }
   ],
   "lastOfficeCount": "19/11/2026",
-  "officeCountDays": 43
+  "officeCountDays": 44
 }
